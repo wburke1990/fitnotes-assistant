@@ -29,13 +29,14 @@ The result is three big days and two light ones:
     paused one. Load is what maintains strength, so volume is what gets cut.
   * TUE / THU -- everything that taxes NO hamstrings, NO spinal extension and no
     hard grip: ALL the pushing (incline, handstand push-ups, ring dips), plus the
-    tib bar, side hypers, the light one-arm calf raise, cable abduction, QL
-    raises, L-sits and neck.
+    tib bar, side hypers, cable abduction, QL raises, L-sits and neck.
 
-Wrist prehab is the exception that lives on the BIG days, filling the rest
-between hyper sets: the extensors and rotators are ANTAGONISTS to crush grip
-rather than more of it, so the day that grips is the day to balance, and they
-cost the hyper nothing.
+Two things live on the BIG days purely to fill the rest between hyper sets, which
+is the only rest on those days with room in it. WRIST PREHAB, because the
+extensors and rotators are ANTAGONISTS to crush grip rather than more of it, so
+the day that grips is the day to balance. And the CALF RAISE, because the hyper
+block's rest requirement grows as its sets run from 35 reps to 70. Neither
+touches the low back or the hamstrings, so the hyper gets a genuine break.
 
 A big day is four blocks and nothing else: hinge, then the Nordic block, then the
 working split squat, then hypers to finish. Anything that could be done on a
@@ -299,10 +300,13 @@ _WRIST_ROTATION = _reps("Wrist Rotation", reps=30, weight=25, count=3)
 # rather than competing for a slot on the big days. 3 sets x 2 days = 6/wk.
 _FACE_PULL = _reps("Face Pull", reps=15, weight=40, count=3)
 
-# Calves: a 40 lb kettlebell held in ONE hand, 35 reps per side (70 total). It is
-# a one-arm hold, but 40 lb is not enough to tire the hands, so it does not count
-# against the grip cluster -- and putting it here keeps three sets off the big
-# days, which are the ones under time pressure.
+# Calves: a 40 lb kettlebell held in ONE hand, 35 reps per side (70 total). 40 lb
+# does not tire the hands, so it is exempt from the grip cluster and could sit
+# anywhere -- it goes in the hyper block because that block's rest requirement
+# GROWS. Hyper sets run 35 reps now and 70 by the end of the mesocycle; two wrist
+# exercises is about two minutes, which is right for 35 and thin for 70. A third
+# filler is what the long sets will want, and it costs nothing to have it there
+# early. Like the wrists, it touches neither the low back nor the hamstrings.
 _CALF = _reps("Standing Calf Raise", reps=70, weight=40, count=3)
 
 # Neck (harness on the cable). Front / back / sides, 20 reps @ 30, 4 sets each.
@@ -358,9 +362,10 @@ def _big_day(suffix: str, *, light: bool) -> Day:
             # Working split squat, already warm. The horizontal pull rides its
             # rest: the split squat costs no grip, so the row can afford to.
             [_SPLIT_SQUAT_PAUSED if light else _SPLIT_SQUAT, _LOW_ROW],
-            # Hypers finish the day, with the wrist prehab filling their rest --
-            # forearms only, so the low back gets a genuine break between sets.
-            [_HYPER, _WRIST_EXTENSION, _WRIST_ROTATION],
+            # Hypers finish the day. Wrist prehab and the calf raise fill their
+            # rest -- forearms and lower leg only, so the low back gets a genuine
+            # break, and three fillers is the rest a 70-rep set will need.
+            [_HYPER, _WRIST_EXTENSION, _WRIST_ROTATION, _CALF],
         ],
     )
 
@@ -370,7 +375,7 @@ def _light_day(suffix: str) -> Day:
     return Day(
         suffix,
         [
-            [_SIDE_HYPER, _RING_DIP, _CALF],
+            [_SIDE_HYPER, _RING_DIP],
             # All the pushing, plus the tib bar and L-sits.
             [_INCLINE, _HSPU, _TIB, _L_SIT],
             [_ABDUCTION, _QL_RAISE, _FACE_PULL],

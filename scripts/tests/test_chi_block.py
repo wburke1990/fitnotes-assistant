@@ -190,13 +190,19 @@ def test_hyper_sets_never_fall_below_thirty_five_reps():
         assert all(s["Secondary"] == 0 for s in hyper["SetDetails"])
 
 
-def test_hypers_finish_every_big_day_with_only_forearm_work_on_their_rest():
-    # The hyper block is last, and the only thing sharing it is the wrist prehab
-    # -- forearms only, so the low back gets a genuine break between sets.
+def test_hypers_finish_every_big_day_resting_against_forearm_and_calf_work():
+    # The hyper block is last. Its fillers are forearms and lower leg only, so
+    # the low back gets a genuine break -- and three of them is the rest a 70-rep
+    # set will need once the ladder gets there.
     # Friday's elephant walk is decompression after the work, not part of it.
     for suffix in BIG_DAYS:
         blocks = [b for b in _names(_by_suffix(suffix)) if b != ["Elephant Walk"]]
-        assert blocks[-1] == [_HYPER, "Wrist Extension", "Wrist Rotation"]
+        assert blocks[-1] == [
+            _HYPER,
+            "Wrist Extension",
+            "Wrist Rotation",
+            "Standing Calf Raise",
+        ]
 
 
 def test_side_hyper_clears_its_floor_on_the_light_days():
@@ -346,16 +352,25 @@ def test_abductors_are_a_maintenance_dose_at_load():
     assert all(s["Secondary"] > 0 for s in _find("Tuesday", "Cable Hip Abduction")["SetDetails"])
 
 
-def test_calves_are_loaded_and_live_on_the_light_days():
+def test_calves_are_loaded_and_fill_the_hyper_rest():
     # 40 lb kettlebell in one hand, 35 reps per side (70 total). It is a one-arm
     # hold, but 40 lb does not tire the hands, so it is exempt from the grip
-    # cluster -- and keeping it here holds three sets off the time-pressured
-    # big days.
-    assert _days_with("Standing Calf Raise") == set(LIGHT_DAYS)
-    for suffix in LIGHT_DAYS:
+    # cluster and could sit anywhere -- it goes in the hyper block because that
+    # block's rest requirement grows with the ladder.
+    assert _days_with("Standing Calf Raise") == set(BIG_DAYS)
+    for suffix in BIG_DAYS:
         calf = _find(suffix, "Standing Calf Raise")
         assert all(s["Secondary"] == 40 for s in calf["SetDetails"])
         assert all(s["Primary"] == 70 for s in calf["SetDetails"])
+        assert _HYPER in next(b for b in _names(_by_suffix(suffix)) if "Standing Calf Raise" in b)
+
+
+def test_the_split_squat_block_stays_uncluttered():
+    # The lift climbing 5 lb a week gets a clean block: the working sets and the
+    # horizontal pull, nothing else.
+    for suffix in BIG_DAYS:
+        work = next(b for b in _names(_by_suffix(suffix)) if b[0] == _SPLIT)
+        assert work == [_SPLIT, "Low Row"]
 
 
 def test_shoulder_health_work_is_present_on_the_light_days():
