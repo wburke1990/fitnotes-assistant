@@ -4,27 +4,118 @@
   "Type": "FNWorkoutDefinitionDTO",
   "Data": [
     {
-      "Id": "72026CE2-1668-44AB-A32F-75F53FDA0C2B",
+      "Id": "641D97C2-0034-4596-951B-D4A90ECF476C",
       "Name": "WH + JJ (2x) - Friday",
       "Deleted": false,
       "SortIndex": 0,
       "Workouts": [
         {
-          "Id": "B46CD37C-1BF4-44A4-AED2-99BD21066620",
+          "Id": "003ACE77-BA10-43E1-9874-92B05C895ED4",
           "IsCurrent": false,
           "IsEveryday": true,
           "Measurements": [],
           "SuperSets": [
             {
-              "Id": "120EBC72-53F6-4DD7-97A7-3E7BFD29334B",
+              "Id": "D68F905C-F117-4075-BA18-C527722499F4",
               "Exercises": [
                 {
-                  "Id": "A5638AA2-8BBC-4F0B-8049-DE0C91250937",
+                  "Id": "896763C8-D8D3-45B7-AB4D-A834A46B5AF5",
+                  "RestTime": 0,
+                  "Rules": [],
+                  "WarmupSetDetails": [],
+                  "SetDetails": [
+                    {
+                      "Id": "D625FB7D-084E-426A-A29A-91BC4FB83ECC",
+                      "Primary": 2,
+                      "Secondary": 120,
+                      "RPE": 0,
+                      "Type": 0,
+                      "Status": 0,
+                      "IsPersonalRecord": false
+                    },
+                    {
+                      "Id": "6E28CAD2-4A76-4831-9569-555FC638FF36",
+                      "Primary": 2,
+                      "Secondary": 120,
+                      "RPE": 0,
+                      "Type": 0,
+                      "Status": 0,
+                      "IsPersonalRecord": false
+                    },
+                    {
+                      "Id": "63919DBB-4D7F-4E6A-8EB3-37662C0871D8",
+                      "Primary": 2,
+                      "Secondary": 120,
+                      "RPE": 0,
+                      "Type": 0,
+                      "Status": 0,
+                      "IsPersonalRecord": false
+                    },
+                    {
+                      "Id": "B6E3136D-CFBD-4B4A-A662-7A22D2134E7F",
+                      "Primary": 2,
+                      "Secondary": 120,
+                      "RPE": 0,
+                      "Type": 0,
+                      "Status": 0,
+                      "IsPersonalRecord": false
+                    }
+                  ],
+                  "Definition": {
+                    "Id": "146A685D-4A2E-4AF8-BEA8-878F72BF36E2",
+                    "Name": "Couch Stretch",
+                    "Deleted": false,
+                    "Equipment": {
+                      "Name": "None",
+                      "Id": "0",
+                      "Deleted": false,
+                      "IsDeletable": false
+                    },
+                    "Categories": [
+                      {
+                        "Name": "Hip Flexors",
+                        "Id": "D2064B30-8C3D-4794-89DD-77C080535633",
+                        "Color": {
+                          "Alpha": 1,
+                          "IsPro": false,
+                          "IsDeletable": false,
+                          "Deleted": false,
+                          "Green": 217,
+                          "Red": 12,
+                          "Name": "Green",
+                          "Blue": 88,
+                          "Id": "2"
+                        }
+                      },
+                      {
+                        "Name": "Quadriceps",
+                        "Id": "7",
+                        "Color": {
+                          "Alpha": 1,
+                          "IsPro": false,
+                          "IsDeletable": false,
+                          "Deleted": false,
+                          "Green": 217,
+                          "Red": 12,
+                          "Name": "Green",
+                          "Blue": 88,
+                          "Id": "2"
+                        }
+                      }
+                    ],
+                    "MaxPrimary": 2,
+                    "MaxSecondary": 120,
+                    "PrimaryFocusId": 1,
+                    "SecondaryFocusId": 3
+                  }
+                },
+                {
+                  "Id": "21FFDEE9-0481-4B57-A5E0-24F6F4D4CE93",
                   "RestTime": 0,
                   "Rules": [],
                   "WarmupSetDetails": [
                     {
-                      "Id": "BB49943D-8CDD-4924-867A-DDBA6FFBFE80",
+                      "Id": "237C7226-B5C5-4D28-B567-94B2A39CBCE2",
                       "Primary": 12,
                       "Secondary": 45,
                       "RPE": 0,
@@ -33,7 +124,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "8EF1AC0C-C8A3-4C0F-B4C7-918B18094805",
+                      "Id": "C5652CBE-1CBB-4CB6-B284-C85D60FFC572",
                       "Primary": 12,
                       "Secondary": 45,
                       "RPE": 0,
@@ -42,7 +133,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "19469BB5-1EA3-4D53-846C-292DBE7E86C2",
+                      "Id": "BE07CCF4-2C03-4541-9B32-B5F6BA5F8E38",
                       "Primary": 12,
                       "Secondary": 95,
                       "RPE": 0,
@@ -51,7 +142,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "E57ABD0B-C38F-438F-8CE2-9AEB3AD29EA2",
+                      "Id": "F866928F-A0C1-4E07-A6E0-926132695575",
                       "Primary": 8,
                       "Secondary": 135,
                       "RPE": 0,
@@ -62,7 +153,7 @@
                   ],
                   "SetDetails": [
                     {
-                      "Id": "0BB60AA8-AF46-400A-BD05-A74423308207",
+                      "Id": "06DE5223-0275-4B7D-82D4-8C9303F38510",
                       "Primary": 8,
                       "Secondary": 155,
                       "RPE": 0,
@@ -71,7 +162,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "35815EB5-ED76-4C5D-869F-EF925D10D552",
+                      "Id": "7E91BEFD-5A61-464A-B64F-43D450057965",
                       "Primary": 8,
                       "Secondary": 155,
                       "RPE": 0,
@@ -80,7 +171,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "68A4AD1E-DAD2-444D-B9B3-0862A9C56A11",
+                      "Id": "CB21C4E6-0773-4760-B4B5-8D13E431997F",
                       "Primary": 8,
                       "Secondary": 155,
                       "RPE": 0,
@@ -89,7 +180,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "A9775AA1-57AC-4E9B-87D0-F4048D16FB24",
+                      "Id": "22F413CD-29E2-48D3-86FD-9CB7060E60C9",
                       "Primary": 8,
                       "Secondary": 155,
                       "RPE": 0,
@@ -99,7 +190,7 @@
                     }
                   ],
                   "Definition": {
-                    "Id": "1325AB26-DA0C-4907-B23B-159401901088",
+                    "Id": "CC474624-2C5F-47D6-9E1B-95E40E887279",
                     "Name": "Snatch-Grip Stiff-Legged RDL",
                     "Deleted": false,
                     "Equipment": {
@@ -175,97 +266,6 @@
                     "PrimaryFocusId": 1,
                     "SecondaryFocusId": 2
                   }
-                },
-                {
-                  "Id": "3573A392-2BD4-47B7-A6A1-798B6ECD2D7B",
-                  "RestTime": 0,
-                  "Rules": [],
-                  "WarmupSetDetails": [],
-                  "SetDetails": [
-                    {
-                      "Id": "222D22EE-FBFA-4C19-B2E8-B08EDC866531",
-                      "Primary": 2,
-                      "Secondary": 120,
-                      "RPE": 0,
-                      "Type": 0,
-                      "Status": 0,
-                      "IsPersonalRecord": false
-                    },
-                    {
-                      "Id": "9486054E-015B-4252-89A2-8DB48A8CADD4",
-                      "Primary": 2,
-                      "Secondary": 120,
-                      "RPE": 0,
-                      "Type": 0,
-                      "Status": 0,
-                      "IsPersonalRecord": false
-                    },
-                    {
-                      "Id": "5E5EA578-DB80-4E95-A7EA-69742339DA52",
-                      "Primary": 2,
-                      "Secondary": 120,
-                      "RPE": 0,
-                      "Type": 0,
-                      "Status": 0,
-                      "IsPersonalRecord": false
-                    },
-                    {
-                      "Id": "4CC30291-35D4-4583-ACED-76F2853DE1E9",
-                      "Primary": 2,
-                      "Secondary": 120,
-                      "RPE": 0,
-                      "Type": 0,
-                      "Status": 0,
-                      "IsPersonalRecord": false
-                    }
-                  ],
-                  "Definition": {
-                    "Id": "6B1DC5A8-483E-45E6-A9DF-8162D8F94901",
-                    "Name": "Couch Stretch",
-                    "Deleted": false,
-                    "Equipment": {
-                      "Name": "None",
-                      "Id": "0",
-                      "Deleted": false,
-                      "IsDeletable": false
-                    },
-                    "Categories": [
-                      {
-                        "Name": "Hip Flexors",
-                        "Id": "D2064B30-8C3D-4794-89DD-77C080535633",
-                        "Color": {
-                          "Alpha": 1,
-                          "IsPro": false,
-                          "IsDeletable": false,
-                          "Deleted": false,
-                          "Green": 217,
-                          "Red": 12,
-                          "Name": "Green",
-                          "Blue": 88,
-                          "Id": "2"
-                        }
-                      },
-                      {
-                        "Name": "Quadriceps",
-                        "Id": "7",
-                        "Color": {
-                          "Alpha": 1,
-                          "IsPro": false,
-                          "IsDeletable": false,
-                          "Deleted": false,
-                          "Green": 217,
-                          "Red": 12,
-                          "Name": "Green",
-                          "Blue": 88,
-                          "Id": "2"
-                        }
-                      }
-                    ],
-                    "MaxPrimary": 2,
-                    "MaxSecondary": 120,
-                    "PrimaryFocusId": 1,
-                    "SecondaryFocusId": 3
-                  }
                 }
               ],
               "Name": "Set 1"
@@ -273,21 +273,21 @@
           ]
         },
         {
-          "Id": "032549CC-AF17-4156-B7C1-75FAD10DDCD9",
+          "Id": "C395D55A-3C59-47B9-93E5-A8629A6A8875",
           "IsCurrent": false,
           "IsEveryday": true,
           "Measurements": [],
           "SuperSets": [
             {
-              "Id": "10EE36A1-CEE7-4F46-859A-2B53C1B4A675",
+              "Id": "ADB957C4-6AAC-4691-9F18-E48B50E787B3",
               "Exercises": [
                 {
-                  "Id": "C5C5E9DF-5AC3-4D60-A7CC-4A12BFE8902B",
+                  "Id": "A45640F6-AA26-427D-B687-7F084D09DA01",
                   "RestTime": 0,
                   "Rules": [],
                   "WarmupSetDetails": [
                     {
-                      "Id": "C670A681-794F-4647-B9F2-155A251DFDB8",
+                      "Id": "56BA95BE-240A-444C-B23E-0622B4762869",
                       "Primary": 10,
                       "Secondary": 180,
                       "RPE": 0,
@@ -296,7 +296,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "C16CD4AF-2461-46C0-984A-4F9B4BC046DE",
+                      "Id": "D740732A-85C6-431F-A9FD-621FAFE8E609",
                       "Primary": 6,
                       "Secondary": 280,
                       "RPE": 0,
@@ -305,7 +305,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "07F7BE24-4BE8-4156-9304-A5CBBD2777A2",
+                      "Id": "7A88B0F5-A548-4F65-9E77-1ADF94DC5206",
                       "Primary": 3,
                       "Secondary": 360,
                       "RPE": 0,
@@ -316,7 +316,7 @@
                   ],
                   "SetDetails": [
                     {
-                      "Id": "61D54DED-A7B6-41BA-85D5-CEF9BC556D34",
+                      "Id": "A1350E20-5486-4389-8EC0-2CD05B60246B",
                       "Primary": 12,
                       "Secondary": 450,
                       "RPE": 0,
@@ -325,7 +325,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "4A169358-A9C4-41D0-8312-FFDFC13FA7A5",
+                      "Id": "697C8F26-DDD9-4F66-91EC-B19D72590E25",
                       "Primary": 12,
                       "Secondary": 450,
                       "RPE": 0,
@@ -334,7 +334,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "9CF68699-4967-4B37-8EF6-A425D9DFCBD1",
+                      "Id": "720BBB9F-D48E-49FA-9A4F-F3F2280DD030",
                       "Primary": 12,
                       "Secondary": 450,
                       "RPE": 0,
@@ -344,7 +344,7 @@
                     }
                   ],
                   "Definition": {
-                    "Id": "3A3EA3B2-2E07-4046-8A6A-A256931A99D8",
+                    "Id": "BF1E6CB1-B860-4ECE-81DE-5AC04F47759B",
                     "Name": "Leg Press",
                     "Deleted": false,
                     "Equipment": {
@@ -422,13 +422,13 @@
                   }
                 },
                 {
-                  "Id": "B7E7C81C-571B-4119-A2D2-E8D8F0E9D125",
+                  "Id": "B7B13A87-7FD6-4EEB-ACFC-CF2593437567",
                   "RestTime": 0,
                   "Rules": [],
                   "WarmupSetDetails": [],
                   "SetDetails": [
                     {
-                      "Id": "96751C99-7037-4D3B-9DE7-14C140C67C13",
+                      "Id": "96A3364D-631E-446E-AE1E-6C4875AB9DEF",
                       "Primary": 24,
                       "Secondary": 100,
                       "RPE": 0,
@@ -437,7 +437,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "339F0B1F-54AF-454E-A64B-C48F041FA0B8",
+                      "Id": "9775F09C-0326-4873-8FA3-675D028D4A7D",
                       "Primary": 24,
                       "Secondary": 100,
                       "RPE": 0,
@@ -446,7 +446,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "F299DCE5-8390-4256-85C5-105B4E00657C",
+                      "Id": "0ABF66C8-901B-4C13-81AC-2D87BF5E6AD7",
                       "Primary": 24,
                       "Secondary": 100,
                       "RPE": 0,
@@ -456,7 +456,7 @@
                     }
                   ],
                   "Definition": {
-                    "Id": "8C7D5B08-87D6-49D0-90C6-40838034CE6B",
+                    "Id": "655BACCF-0A9E-4DC9-9C6F-E6B1125DD09C",
                     "Name": "Hamstring Curl",
                     "Deleted": false,
                     "Equipment": {
@@ -504,12 +504,12 @@
                   }
                 },
                 {
-                  "Id": "468EC5C6-7A16-4AAA-BC16-4C0906491459",
+                  "Id": "14857C9A-6814-4BEC-9926-5CEAD6943AF0",
                   "RestTime": 0,
                   "Rules": [],
                   "WarmupSetDetails": [
                     {
-                      "Id": "138D1C77-C096-4B99-A86E-1762C8A2E555",
+                      "Id": "85C03FBC-C6A5-4341-B0F4-6EF52E8CCE21",
                       "Primary": 24,
                       "Secondary": 0,
                       "RPE": 0,
@@ -518,7 +518,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "EDFCD4E3-3782-4B14-B30C-2B55DD6C7C43",
+                      "Id": "0E98BDA2-6A61-42A7-8055-D87EE1A7EA71",
                       "Primary": 24,
                       "Secondary": 0,
                       "RPE": 0,
@@ -527,7 +527,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "BC07DF03-675C-45E0-8C78-8C02D0DCEA6E",
+                      "Id": "8198CC5A-4B51-4E44-AB27-DA95B3368BC1",
                       "Primary": 24,
                       "Secondary": 50,
                       "RPE": 0,
@@ -538,7 +538,7 @@
                   ],
                   "SetDetails": [
                     {
-                      "Id": "109EAC04-A35D-4954-BE6F-99AFCCC00D03",
+                      "Id": "A7B5B237-C8DE-43BB-B05D-A617B178751E",
                       "Primary": 24,
                       "Secondary": 90,
                       "RPE": 0,
@@ -547,7 +547,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "A76634BB-9478-4DC5-84FF-018E8E6B8F8D",
+                      "Id": "DCA8AA2E-0E2B-42D8-AC10-9960F8A28397",
                       "Primary": 24,
                       "Secondary": 90,
                       "RPE": 0,
@@ -556,7 +556,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "00248DC9-DB3D-4A47-A12E-C9E7E94B1125",
+                      "Id": "16FF7D5F-29E4-448E-90ED-4DB2EE3A9029",
                       "Primary": 24,
                       "Secondary": 90,
                       "RPE": 0,
@@ -566,7 +566,7 @@
                     }
                   ],
                   "Definition": {
-                    "Id": "8A3B2481-5DD6-46E9-8362-9D72395A3499",
+                    "Id": "EA345C9B-2D69-4386-8BBB-7365B05BCA0F",
                     "Name": "ATG Split Squat",
                     "Deleted": false,
                     "Equipment": {
@@ -634,22 +634,22 @@
           ]
         },
         {
-          "Id": "4BA293C3-2F04-4E93-8925-80729E7D3FD4",
+          "Id": "9CEC4F58-2C40-4DA2-91A7-3AE3FA5136C3",
           "IsCurrent": false,
           "IsEveryday": true,
           "Measurements": [],
           "SuperSets": [
             {
-              "Id": "6312C75D-C45B-4D3E-987D-40F2A1E4E85D",
+              "Id": "59906CA8-D3A6-4F50-BB5B-E13D973ED054",
               "Exercises": [
                 {
-                  "Id": "7C601B9A-F1BE-4291-8062-08CCF900ED4F",
+                  "Id": "E2149757-5F83-4373-80E7-1562332D2CC4",
                   "RestTime": 0,
                   "Rules": [],
                   "WarmupSetDetails": [],
                   "SetDetails": [
                     {
-                      "Id": "5AFEA0C1-41D5-431E-83C8-585DA83A8E10",
+                      "Id": "49B8A748-CDEF-48A2-9BC2-CABAAC58D9B2",
                       "Primary": 70,
                       "Secondary": 25,
                       "RPE": 0,
@@ -658,7 +658,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "47668598-198E-45AC-89BF-845AD43788F2",
+                      "Id": "84C43075-EAD0-4C37-A1E5-307A74B1F209",
                       "Primary": 70,
                       "Secondary": 25,
                       "RPE": 0,
@@ -667,7 +667,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "4C9DEF30-1C65-4913-9DB2-D19ECF67B373",
+                      "Id": "F9679EB4-A543-428A-A28C-16ABC905F203",
                       "Primary": 70,
                       "Secondary": 25,
                       "RPE": 0,
@@ -676,7 +676,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "14311656-A630-4F78-8913-0FC23AE7AFC0",
+                      "Id": "B4C71B4D-41A7-404E-8202-49806576E1F9",
                       "Primary": 70,
                       "Secondary": 25,
                       "RPE": 0,
@@ -686,7 +686,7 @@
                     }
                   ],
                   "Definition": {
-                    "Id": "F0B70B04-1B44-4A1F-992E-CD0FD85DB15E",
+                    "Id": "751C623B-A4D5-4F31-A25A-055AA2FA61F5",
                     "Name": "Tibialis Raise",
                     "Deleted": false,
                     "Equipment": {
@@ -719,13 +719,13 @@
                   }
                 },
                 {
-                  "Id": "58DD7A7C-96AC-4A13-89A3-D8CBDED3A307",
+                  "Id": "C6F69C5B-003D-4F53-938F-B221E5F66615",
                   "RestTime": 0,
                   "Rules": [],
                   "WarmupSetDetails": [],
                   "SetDetails": [
                     {
-                      "Id": "BBC0D575-75C0-4E28-8171-A53CAEC27BEB",
+                      "Id": "5F7B8ED5-3DE0-40E4-B076-1B0E67D7774A",
                       "Primary": 35,
                       "Secondary": 110,
                       "RPE": 0,
@@ -734,7 +734,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "C03658E7-1361-4245-9790-BD61A36610D2",
+                      "Id": "C73D8CE4-6F98-4598-8403-44AF8B429384",
                       "Primary": 35,
                       "Secondary": 110,
                       "RPE": 0,
@@ -743,7 +743,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "870A2341-B08D-454E-AB9C-790AA44D446B",
+                      "Id": "20D85C90-7F37-407A-92BD-F9A82DD1152E",
                       "Primary": 35,
                       "Secondary": 110,
                       "RPE": 0,
@@ -752,7 +752,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "A96D8D50-B5F3-47EC-94EA-C3C146CADA76",
+                      "Id": "894983DD-79CC-4278-80ED-EAA92BFEAFA5",
                       "Primary": 35,
                       "Secondary": 110,
                       "RPE": 0,
@@ -762,7 +762,7 @@
                     }
                   ],
                   "Definition": {
-                    "Id": "287A155B-1718-4E45-9657-3C2C78A66A93",
+                    "Id": "28CEB74E-18DF-4B11-AE6C-37AA427C99ED",
                     "Name": "Seated Calf Raise",
                     "Deleted": false,
                     "Equipment": {
@@ -795,13 +795,13 @@
                   }
                 },
                 {
-                  "Id": "0411DB99-F38D-4F34-A2FB-15F70E696277",
+                  "Id": "706D6D71-EAC5-47DB-B5D7-B73F99922EC1",
                   "RestTime": 0,
                   "Rules": [],
                   "WarmupSetDetails": [],
                   "SetDetails": [
                     {
-                      "Id": "9CF7D93A-5C4F-4B76-BA9C-0AF2295E173A",
+                      "Id": "33D3849E-426E-4AC5-9533-DE247378DB26",
                       "Primary": 35,
                       "Secondary": 0,
                       "RPE": 0,
@@ -810,7 +810,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "5CA0A963-7C48-4CD2-A9B1-02665A949E39",
+                      "Id": "17D46C73-6332-436E-B8CE-5CE95E2C66E2",
                       "Primary": 35,
                       "Secondary": 0,
                       "RPE": 0,
@@ -819,7 +819,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "526AC268-A2FC-40A5-8F2B-5FA8F1E441F9",
+                      "Id": "A7E8F3CC-83D7-448C-BDAB-7B21F72AD7F9",
                       "Primary": 35,
                       "Secondary": 0,
                       "RPE": 0,
@@ -829,7 +829,7 @@
                     }
                   ],
                   "Definition": {
-                    "Id": "6E191A83-48B8-4DEF-8F1D-E93610AB5D28",
+                    "Id": "F550FF9B-9516-49E7-AFDE-FCF8AEAD3920",
                     "Name": "Hyperextension",
                     "Deleted": false,
                     "Equipment": {
@@ -892,13 +892,13 @@
                   }
                 },
                 {
-                  "Id": "DCF3E414-4DD3-48A4-98CB-5528CA6DA574",
+                  "Id": "F3598B26-08F4-4873-9903-B25F5D456DB3",
                   "RestTime": 0,
                   "Rules": [],
                   "WarmupSetDetails": [],
                   "SetDetails": [
                     {
-                      "Id": "D8747DE6-483A-4C0D-87C0-FE276B5A8D67",
+                      "Id": "032AEF1B-9D76-4285-9E31-ABE28A299B4C",
                       "Primary": 50,
                       "Secondary": 12,
                       "RPE": 0,
@@ -907,7 +907,7 @@
                       "IsPersonalRecord": false
                     },
                     {
-                      "Id": "76738021-5CC1-42FD-84D1-6977F445FAB0",
+                      "Id": "84D3ED43-4F92-4A23-897A-C0DE28277C33",
                       "Primary": 50,
                       "Secondary": 12,
                       "RPE": 0,
@@ -917,7 +917,7 @@
                     }
                   ],
                   "Definition": {
-                    "Id": "803773DC-BE00-41AA-A9A0-C8EFDB9B6E09",
+                    "Id": "2AEF6F73-F3F7-4F9A-BADF-E343E7DAA03E",
                     "Name": "Cable External Rotation",
                     "Deleted": false,
                     "Equipment": {
@@ -955,22 +955,22 @@
           ]
         },
         {
-          "Id": "B61162D3-7173-4C22-9228-815BCAF5DB2B",
+          "Id": "C9C63891-F108-4920-9064-4D911F2CBDB7",
           "IsCurrent": false,
           "IsEveryday": true,
           "Measurements": [],
           "SuperSets": [
             {
-              "Id": "85B37BBF-99F6-44A2-98F0-B29105A18DF1",
+              "Id": "CF009171-7E16-4F86-9E88-C6F3A5F491C8",
               "Exercises": [
                 {
-                  "Id": "4F829517-57E8-4ABC-8346-C4C947B9701F",
+                  "Id": "8330AD0A-5EBE-4C8D-A94E-61760BA486B5",
                   "RestTime": 0,
                   "Rules": [],
                   "WarmupSetDetails": [],
                   "SetDetails": [
                     {
-                      "Id": "A9885BC2-3420-44BA-8F90-A69B85F1DF6B",
+                      "Id": "156B73D5-0FAE-4F40-A41D-0AA18032456E",
                       "Primary": 240,
                       "Secondary": 0,
                       "RPE": 0,
@@ -980,7 +980,7 @@
                     }
                   ],
                   "Definition": {
-                    "Id": "2F47A06C-EC2C-4914-BD8D-869885748612",
+                    "Id": "D131B882-07F5-4312-861E-315E60B8EA70",
                     "Name": "Elephant Walk",
                     "Deleted": false,
                     "Equipment": {

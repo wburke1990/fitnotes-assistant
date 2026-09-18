@@ -277,7 +277,12 @@ def _days() -> list[Day]:
         "Monday",
         [
             # RDL on a fresh back, with stretches riding the rest at the platform.
-            [_RDL, _COUCH],
+            # The stretch is listed FIRST: FitNotes renders an exercise's warm-up
+            # sets at the top of its entry, so a stretch listed second would land
+            # before the RDL's ramp instead of inside it. Leading, the round-robin
+            # runs stretch -> RDL -> stretch -> RDL, which puts a bout between the
+            # 135 warm-up and the first 155 working set, and between every set after.
+            [_COUCH, _RDL],
             # Leg superset (leg press / curl / split squat), 3 rounds.
             list(_LEG_SUPERSET),
             # Hyper + calf + tibialis + cuff (all adjacent machines/cables).
@@ -311,8 +316,8 @@ def _days() -> list[Day]:
     friday = Day(
         "Friday",
         [
-            # RDL with stretches at the platform (mirrors Monday).
-            [_RDL, _COUCH],
+            # RDL with stretches at the platform (mirrors Monday, stretch first).
+            [_COUCH, _RDL],
             # Leg superset, 3 rounds (split squat carries an extra warm-up rung).
             list(_LEG_SUPERSET_FRI),
             # Hyper + calf + tibialis + cuff.

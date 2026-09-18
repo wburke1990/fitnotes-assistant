@@ -73,12 +73,16 @@ def test_neck_is_last_and_only_on_the_short_days():
         assert not any(name.startswith("Neck ") for name in flat)
 
 
-def test_rdl_block_is_just_rdl_and_stretches_at_the_platform():
-    # On Mon/Fri the platform block is RDL + stretches only -- no walking off to
+def test_rdl_block_is_just_stretches_and_rdl_at_the_platform():
+    # On Mon/Fri the platform block is stretches + RDL only -- no walking off to
     # the ankle machines. Ankle work lives in the hyper block instead.
+    # The stretch LEADS: FitNotes renders an exercise's warm-up sets at the top
+    # of its entry, so a stretch listed second would land before the RDL's ramp
+    # instead of inside it. Leading, a bout falls between the 135 warm-up and the
+    # first 155 working set, and between every working set after.
     for suffix in ("Monday", "Friday"):
         rdl_block = _names(_by_suffix(suffix))[0]
-        assert rdl_block == ["Snatch-Grip Stiff-Legged RDL", "Couch Stretch"]
+        assert rdl_block == ["Couch Stretch", "Snatch-Grip Stiff-Legged RDL"]
 
 
 def test_hyper_block_opens_with_ankle_work_then_hyper_then_cuff():
