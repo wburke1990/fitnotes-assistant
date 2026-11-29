@@ -65,8 +65,9 @@ def test_rdl_matches_the_existing_two_set_chicago_rdl():
     rdl = _find(build(MAPPINGS), "Snatch-Grip Stiff-Legged RDL")
     assert [(s["Primary"], s["Secondary"]) for s in rdl["SetDetails"]] == [(8, 155)] * 2
     ramp = [(s["Primary"], s["Secondary"]) for s in rdl["WarmupSetDetails"]]
-    assert ramp == [(12, 45), (12, 95), (8, 135)]
-    assert ramp == [(w.reps, w.weight) for w in chi_block._RDL_LIGHT.warmups]
+    assert ramp == [(12, 45), (12, 45), (12, 95), (8, 135)]
+    # chi_block's Wednesday ramp, with a second empty-bar set up front.
+    assert ramp == [(12, 45)] + [(w.reps, w.weight) for w in chi_block._RDL_LIGHT.warmups]
 
 
 def test_stretch_is_two_sides_of_two_minutes_per_set():
