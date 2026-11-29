@@ -7,8 +7,9 @@ progression floor from scripts/programs/README.md -- without any one session
 getting long.
 
 Four supersets, in order:
-  1. Snatch-grip RDL (155 x 8, Wednesday's ramp from chi_block) led by the
-     quad/couch stretch, so a stretch bout lands between the ramp and each set.
+  1. Snatch-grip RDL (155 x 8, Wednesday's chi_block ramp plus an extra 45)
+     led by the quad/couch stretch, so a stretch bout lands between the ramp
+     and each set.
   2. Side-lying hyper (adductors) + one-arm calf raise.
   3. Hyperextension: each set is 10/side one-legged THEN 10 round-back.
   4. Front rack split squat + tibialis -- STARTS NEXT WEEK.
@@ -50,13 +51,15 @@ def _reps(name: str, reps: int, weight: float, count: int = WORKING_SETS) -> Mov
 
 
 # --- Block 1: hinge -----------------------------------------------------------
-# Same lift, same 155 x 8 x 2, and the SAME ramp as chi_block's Wednesday RDL
-# (the existing Chicago day with two working sets): 45x12, 95x12, 135x8. Logged
-# as warm-up sets, so they add time but not volume.
+# Same lift, same 155 x 8 x 2 as chi_block's Wednesday RDL (the existing Chicago
+# day with two working sets), and its ramp with a second empty-bar set up front:
+# 45x12, 45x12, 95x12, 135x8. Logged as warm-up sets, so they add time but not
+# volume.
 RDL = Move(
     "Snatch-Grip Stiff-Legged RDL",
     [SetConfig(reps=8, weight=155) for _ in range(WORKING_SETS)],
     warmups=[
+        SetConfig(reps=12, weight=45),
         SetConfig(reps=12, weight=45),
         SetConfig(reps=12, weight=95),
         SetConfig(reps=8, weight=135),
