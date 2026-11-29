@@ -30,30 +30,31 @@ def test_plan_name():
     assert build(MAPPINGS)["Data"][0]["Name"] == "CHI - Daily" == PLAN_NAME
 
 
-def test_block_order_without_future_moves():
+def test_block_order_includes_future_moves_and_ends_with_the_raise():
     assert _names(build(MAPPINGS)) == [
         ["Couch Stretch", "Snatch-Grip Stiff-Legged RDL"],
-        ["Side-Lying Hyperextension Adductor Raise", "Standing Calf Raise"],
-        ["Hyperextension"],
+        [
+            "Side-Lying Hyperextension Adductor Raise",
+            "Standing Calf Raise",
+            "Side-Lying External Rotation",
+        ],
+        ["Hyperextension", "L-Sit"],
         ["Front Rack Split Squat", "Tibialis Raise"],
         ["Side Lying Lateral Raise"],
     ]
 
 
-def test_future_moves_slot_into_their_supersets():
-    names = _names(build(MAPPINGS, include_future=True))
-    assert names[1][-1] == "Side-Lying External Rotation"
-    assert names[2] == ["Hyperextension", "L-Sit"]
+def test_future_moves_are_the_add_later_pair():
     assert {m.name for m in FUTURE_MOVES} == {"Side-Lying External Rotation", "L-Sit"}
 
 
 def test_each_superset_is_its_own_block():
-    for workout in (build(MAPPINGS), build(MAPPINGS, include_future=True)):
-        assert all(len(b["SuperSets"]) == 1 for b in workout["Data"][0]["Workouts"])
+    workout = build(MAPPINGS)
+    assert all(len(b["SuperSets"]) == 1 for b in workout["Data"][0]["Workouts"])
 
 
 def test_two_working_sets_of_everything_but_the_optional_raise():
-    workout = build(MAPPINGS, include_future=True)
+    workout = build(MAPPINGS)
     for ss in _supersets(workout):
         for ex in ss["Exercises"]:
             expected = 1 if ex["Definition"]["Name"] == "Side Lying Lateral Raise" else WORKING_SETS
@@ -75,13 +76,13 @@ def test_stretch_is_two_sides_of_two_minutes_per_set():
 
 
 def test_l_sit_is_timed():
-    l_sit = _find(build(MAPPINGS, include_future=True), "L-Sit")
+    l_sit = _find(build(MAPPINGS), "L-Sit")
     assert l_sit["Definition"]["PrimaryFocusId"] == 3
     assert all(s["Primary"] == 15 for s in l_sit["SetDetails"])
 
 
 def test_prescribed_loads():
-    workout = build(MAPPINGS, include_future=True)
+    workout = build(MAPPINGS)
     expected = {
         "Side-Lying Hyperextension Adductor Raise": (16, 0),
         "Standing Calf Raise": (70, 40),
