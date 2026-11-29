@@ -15,9 +15,9 @@ Four supersets, in order:
 Then an OPTIONAL side-lying lateral raise, one set, on its own after everything.
 
 Two moves are FUTURE additions (side-lying external rotation in block 2, tucked
-L-sit in block 3). A .fnw has no notes field, so they are left out of the
-generated file by default and the "add later" cue lives in the companion note:
-plans/chi/CHI - Daily notes.txt. Pass --include-future to emit them.
+L-sit in block 3). They are IN the file -- skip them until ready. A .fnw has no
+notes field, so the "add later" cue lives in the companion note:
+plans/chi/CHI - Daily notes.txt.
 
 Recording follows chi_block's per-side convention: sided moves log TOTAL reps
 across both sides as one set; weights are what is actually on the bar / in hand.
@@ -103,26 +103,25 @@ TIB = _reps("Tibialis Raise", reps=70, weight=25)
 # than round-robining into an earlier superset.
 LATERAL_RAISE = _reps("Side Lying Lateral Raise", reps=40, weight=15, count=1)
 
+# Add-later moves: in the file, skipped until ready (see the notes file).
 FUTURE_MOVES = (EXTERNAL_ROTATION, L_SIT)
 
 
-def blocks(*, include_future: bool = False) -> list[list[Move]]:
-    """The ordered supersets; FUTURE moves are included only on request."""
-    layout = [
+def blocks() -> list[list[Move]]:
+    """The ordered supersets, future moves included."""
+    return [
         [QUAD_STRETCH, RDL],
         [SIDE_HYPER, CALF, EXTERNAL_ROTATION],
         [HYPER, L_SIT],
         [SPLIT_SQUAT, TIB],
         [LATERAL_RAISE],
     ]
-    return [[m for m in block if include_future or m not in FUTURE_MOVES] for block in layout]
 
 
-def build(mappings: ExerciseMapping, *, include_future: bool = False) -> dict[str, Any]:
+def build(mappings: ExerciseMapping) -> dict[str, Any]:
     """Build the CHI - Daily workout dict."""
     supersets = [
-        build_superset([_build_move(move, mappings) for move in block])
-        for block in blocks(include_future=include_future)
+        build_superset([_build_move(move, mappings) for move in block]) for block in blocks()
     ]
     return build_workout_from_supersets(PLAN_NAME, supersets)
 
@@ -134,14 +133,9 @@ def main() -> None:
     """Write CHI - Daily.fnw to plans/chi/."""
     parser = argparse.ArgumentParser(description="Generate the CHI daily routine")
     parser.add_argument("--output-dir", type=Path, default=_DEFAULT_OUTPUT_DIR)
-    parser.add_argument(
-        "--include-future",
-        action="store_true",
-        help="Also emit the add-later moves (external rotation, L-sit)",
-    )
     args = parser.parse_args()
 
-    workout = build(load_exercise_mappings(), include_future=args.include_future)
+    workout = build(load_exercise_mappings())
     output_path = args.output_dir / f"{PLAN_NAME}.fnw"
     write_workout_file(workout, output_path)
     print(f"Wrote {PLAN_NAME} -> {output_path}")
